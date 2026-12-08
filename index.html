@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prévia | Cabana do Pai Miguel das Almas</title>
+<meta name="description" content="Prévia do site da Cabana do Pai Miguel das Almas.">
+<style>
+:root{color-scheme:light;--ink:#132e29;--paper:#f7f8f3;--accent:#d9f879;--line:#d2dbd1}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}a{color:inherit}a:focus-visible,summary:focus-visible{outline:3px solid #538c4e;outline-offset:5px}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}.grid{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(28px,6vw,80px);align-items:center}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.06;letter-spacing:-.045em;margin:0 0 1.25rem}h1{font-size:clamp(3rem,7vw,6rem)}h2{font-size:clamp(2.4rem,5vw,4rem)}.section{padding:clamp(28px,4vw,52px) 0}.contact{width:100%;padding-block:clamp(32px,6vw,64px);border-block:1px solid var(--line);background:white}.contact p{margin-bottom:0}footer{padding:1.5rem 0;border-top:1px solid var(--line);font-size:.9rem}.skip{position:absolute;left:1rem;top:-100px;background:white;padding:.5rem}.skip:focus{top:1rem}
+@media(max-width:700px){.grid,}
+.site-header{position:sticky;top:0;height:0;z-index:10}
+.overlay-brand{position:absolute;top:clamp(.55rem,1.6vw,1.25rem);left:clamp(.75rem,3.5vw,3.5rem);display:block;border-radius:50%;background:#fff;box-shadow:0 2px 12px #0006}
+.overlay-brand img{display:block;width:clamp(42px,5vw,66px);height:auto;border-radius:50%}
+.overlay-nav{position:absolute;top:clamp(.55rem,1.6vw,1.25rem);right:clamp(.75rem,3.5vw,3.5rem);display:flex;align-items:center;gap:clamp(.35rem,1.5vw,1.4rem);max-width:calc(100% - 90px);color:#fff}
+.overlay-nav a{display:flex;align-items:center;justify-content:center;min-height:clamp(44px,4vw,58px);padding:.45rem clamp(.65rem,1.7vw,1.7rem);border:1px solid #ffffff30;border-radius:999px;background:#0878b8;box-shadow:0 3px 12px #0002;text-align:center;text-decoration:none;font-size:clamp(.8rem,1.25vw,1.1rem);font-weight:750;line-height:1.15}
+.overlay-nav a:hover,.overlay-nav a:focus-visible{background:#065e92;outline-color:#fff}
+.overlay-brand:focus-visible{outline-color:#fff}
+@media(max-width:420px){.overlay-brand{left:.4rem}.overlay-brand img{width:36px}.overlay-nav{right:.4rem;gap:.2rem;max-width:calc(100% - 55px)}.overlay-nav a{padding-inline:.4rem}}
+main[id],section[id]{scroll-margin-top:85px}
+.skip:focus{position:fixed;z-index:20}
+.banner{position:relative;background:#081827}
+.banner::after{position:absolute;inset:auto 0 0;height:clamp(30px,7vw,110px);background:linear-gradient(to bottom,transparent,var(--paper));content:"";pointer-events:none}
+.banner img{display:block;width:100%;height:auto}
+.banner-title{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.theme-toggle{display:grid;place-items:center;flex:0 0 auto;width:44px;height:44px;border:1px solid #ffffff38;border-radius:50%;background:#0878b8;color:#fff;font:700 1.25rem/1 system-ui,sans-serif;cursor:pointer}
+.theme-toggle:hover,.theme-toggle:focus-visible{background:#065e92;outline-color:#fff}
+.theme-toggle:focus-visible{outline:2px solid #fff;outline-offset:3px}
+html[data-theme="dark"]{color-scheme:dark;--ink:#e8f1f7;--paper:#10202c;--line:#476271}
+html[data-theme="dark"] .contact,html[data-theme="dark"] .skip{background:#172d3d}
+
+@media(max-width:420px){.overlay-nav a{padding-inline:.3rem}.theme-toggle{width:38px}}
+.atendimento{--overlap:clamp(28px,5vw,76px);--card-bg:#fff;position:relative;margin-top:calc(-1 * var(--overlap));padding-bottom:clamp(20px,3vw,40px);background:linear-gradient(to bottom,transparent var(--overlap),var(--paper) var(--overlap))}
+.atendimento-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px);margin-block:0;padding:0;list-style:none}
+.atendimento-cards li{border:1px solid var(--line);border-top:4px solid #0878b8;border-radius:14px;background:var(--card-bg);padding:clamp(18px,3vw,36px);box-shadow:0 10px 28px #08182724}
+.atendimento-cards h3{margin:0 0 .5rem;line-height:1.2;font-size:clamp(1.1rem,2vw,1.45rem)}
+.atendimento-cards p{margin:0}
+html[data-theme="dark"] .atendimento{--card-bg:#172d3d}
+@media(min-width:621px){
+  .atendimento-cards{row-gap:0}
+  .atendimento-cards > li{display:grid;grid-row:span 3;grid-template-rows:subgrid;align-items:start}
+  .atendimento-cards > li > h3{grid-row:1}
+  .atendimento-cards > li > p{grid-row:2}
+  .atendimento-cards > li > :is(.card-cta,.card-details){grid-row:3;justify-self:start}
+}
+@media(max-width:620px){.atendimento-cards{grid-template-columns:1fr}}
+.card-cta{display:inline-flex;align-items:center;min-height:44px;margin-top:.45rem;padding:.45rem 1.1rem;border-radius:999px;background:#0878b8;color:#fff;text-decoration:none;font-weight:750}
+.card-cta:hover,.card-cta:focus-visible{background:#065e92}
+.card-details summary{cursor:pointer;list-style:none}
+.card-details summary::-webkit-details-marker{display:none}
+.card-details[open] p{margin-top:.65rem}
+.location{padding-bottom:clamp(28px,4vw,52px)}
+.location h2{margin-bottom:.65rem}
+.location p{margin:0 0 1rem}
+.location-map{display:block;width:100%;height:clamp(240px,38vw,360px);border:1px solid var(--line);border-radius:12px}
+.location .card-cta{margin-top:.85rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#principal">Pular para o conteúdo</a>
+<header class="site-header">
+  <a class="overlay-brand" href="#principal" aria-label="Cabana do Pai Miguel das Almas, início">
+    <img src="cpma.webp" width="1080" height="1090" alt="">
+  </a>
+  <nav class="overlay-nav" aria-label="Navegação principal">
+    <a href="#contato">Contato</a>
+    <a href="#blog">Blog</a>
+    <button class="theme-toggle" type="button" aria-label="Modo escuro" aria-pressed="false" title="Ativar modo escuro"><span aria-hidden="true">☾</span></button>
+  </nav>
+</header>
+<main id="principal">
+<section class="banner" aria-labelledby="banner-titulo">
+  <h1 id="banner-titulo" class="banner-title">Cabana do Pai Miguel das Almas</h1>
+  <img src="banner-cabana-amanhecer-v3.webp" width="1672" height="941" fetchpriority="high" alt="Pai Miguel e Arranca-Toco em primeiro plano, com a logo da Cabana surgindo entre os dois na borda inferior.">
+</section>
+<section class="atendimento" id="atendimento" aria-labelledby="atendimento-titulo">
+  <h2 id="atendimento-titulo" class="banner-title">Destaques da Cabana</h2>
+  <ol class="wrap atendimento-cards">
+    <li>
+      <h3>NOSSAS REDES SOCIAIS</h3>
+      <p>Acompanhe nossas postagens em nossas redes sociais</p>
+      <a class="card-cta" href="https://www.instagram.com/cabanapaimigueldasalmas/" target="_blank" rel="noopener noreferrer" aria-label="Saiba mais no Instagram da Cabana (abre em nova aba)">Saiba mais</a>
+    </li>
+    <li>
+      <h3>AGENDA</h3>
+      <p>Acompanhe nossa agenda mensal</p>
+      <details class="card-details">
+        <summary class="card-cta">Saiba mais<span class="banner-title"> sobre a agenda</span></summary>
+        <p>As datas e os horários serão publicados aqui.</p>
+      </details>
+    </li>
+    <li>
+      <h3>CAMPANHAS</h3>
+      <p>Saiba como contribuir com as campanhas da casa</p>
+      <details class="card-details">
+        <summary class="card-cta">Saiba mais<span class="banner-title"> sobre as campanhas</span></summary>
+        <p>As informações sobre como contribuir serão publicadas aqui.</p>
+      </details>
+    </li>
+  </ol>
+</section>
+<section class="section" id="blog"><div class="wrap"><h2>Blog</h2><p>Em breve, as primeiras publicações.</p></div></section>
+<section class="section" id="contato">
+  <div class="contact">
+    <div class="wrap">
+    <h2>Quer se tornar um sócio da Cabana?</h2>
+    <p>Clique em “Saiba mais”, torne-se um sócio da casa e contribua para a manutenção do nosso terreiro.</p>
+    <details class="card-details">
+      <summary class="card-cta">Saiba mais<span class="banner-title"> sobre como se tornar sócio</span></summary>
+      <p>Em breve, informações sobre como se tornar sócio da Cabana.</p>
+    </details>
+    </div>
+  </div>
+</section>
+<section class="wrap location" aria-labelledby="localizacao-titulo">
+  <h2 id="localizacao-titulo">Localização</h2>
+  <p>Rua Samuel das Neves, 932 - Pechincha</p>
+  <iframe class="location-map" title="Mapa da Cabana do Pai Miguel das Almas" src="https://maps.google.com/maps?q=Rua%20Samuel%20das%20Neves%2C%20932%20-%20Pechincha&amp;output=embed" width="1120" height="360" loading="lazy"></iframe>
+  <a class="card-cta" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Samuel%20das%20Neves%2C%20932%20-%20Pechincha" target="_blank" rel="noopener noreferrer">Como chegar</a>
+</section>
+</main>
+<footer><div class="wrap">Cabana do Pai Miguel das Almas · Prévia do site</div></footer>
+<script>
+const themeButton = document.querySelector(".theme-toggle");
+const themeIcon = themeButton.querySelector("span");
+const themeStorageKey = "cabana-theme";
+
+function applyTheme(dark) {
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+  themeButton.setAttribute("aria-pressed", String(dark));
+  themeButton.title = dark ? "Ativar modo claro" : "Ativar modo escuro";
+  themeIcon.textContent = dark ? "☀" : "☾";
+}
+
+try {
+  applyTheme(localStorage.getItem(themeStorageKey) === "dark");
+} catch {
+  applyTheme(false);
+}
+
+themeButton.addEventListener("click", () => {
+  const dark = document.documentElement.dataset.theme !== "dark";
+  applyTheme(dark);
+  try {
+    localStorage.setItem(themeStorageKey, dark ? "dark" : "light");
+  } catch {
+    // A troca também funciona em navegadores que bloqueiam armazenamento local.
+  }
+});
+</script>
+</body>
+</html>

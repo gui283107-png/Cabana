@@ -1,0 +1,22 @@
+// Horários locais de São Paulo. Use AAAA-MM-DD e HH:MM.
+const eventosDaCabana = [
+  { data: "2026-12-01", hora: "17:00", titulo: "Sessão de Doutrina" },
+  { data: "2026-12-01", hora: "20:30", titulo: "Sessão de Doutrina" },
+  { data: "2026-12-03", hora: "09:00", titulo: "Terapias Integrativas", exibirNoBanner: false },
+  { data: "2026-12-05", hora: "16:00", titulo: "Festa Iansã e Oxum" },
+  { data: "2026-12-07", hora: "20:00", titulo: "Senzala de Preces" },
+  { data: "2026-12-08", hora: "17:00", titulo: "Sessão de Doutrina" },
+  { data: "2026-12-08", hora: "20:30", titulo: "Sessão de Doutrina" },
+  { data: "2026-12-09", hora: "20:00", titulo: "Curso de Médiuns" },
+  { data: "2026-12-10", hora: "09:00", titulo: "Terapias Integrativas", exibirNoBanner: false },
+  { data: "2026-12-12", hora: "14:00", titulo: "Consulta com Pretos Velhos" },
+  { data: "2026-12-15", hora: "17:00", titulo: "Sessão de Doutrina" },
+  { data: "2026-12-15", hora: "20:30", titulo: "Sessão de Doutrina" },
+  { data: "2026-12-16", hora: "20:00", titulo: "Curso de Médiuns" },
+  { data: "2026-12-17", hora: "09:00", titulo: "Terapias Integrativas", exibirNoBanner: false },
+  { data: "2026-12-19", hora: "16:00", titulo: "Festa de Encerramento" },
+  { data: "2026-12-22", hora: "17:00", titulo: "Sessão de Doutrina" },
+  { data: "2026-12-22", hora: "20:30", titulo: "Sessão de Doutrina" },
+  { data: "2026-12-24", hora: "09:00", titulo: "Terapias Integrativas", exibirNoBanner: false },
+  { data: "2026-12-31", hora: "09:00", titulo: "Terapias Integrativas", exibirNoBanner: false },
+];

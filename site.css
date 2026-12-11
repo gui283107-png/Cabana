@@ -221,7 +221,13 @@ html[data-theme="dark"] .page-content > .campaign:not(.caravana-content){backgro
 .agenda-cartaz-texto time{font-weight:750}
 .agenda-cartaz-texto p{margin:.45rem 0 0;font-size:.875rem}
 @media(max-width:620px){
-  .agenda-cartaz-texto{width:min(22rem,85%)}
+  .agenda-banner{width:calc(100% - 24px)}
+  .agenda-conteudo{padding:12px}
+  .agenda-banner .agenda-eventos li.agenda-evento-cartaz{min-height:250px;padding:20px;align-items:flex-end}
+  .agenda-cartaz-foto{left:60%;right:auto;transform:translateX(-60%);min-width:560px}
+  .agenda-evento-cartaz::before{background:linear-gradient(90deg,#171415c4,#17141522),linear-gradient(0deg,#171415eb,transparent 88%)}
+  .agenda-cartaz-texto{width:min(22rem,100%);overflow-wrap:break-word}
+  .agenda-cartaz-texto b{font-size:clamp(1.65rem,6.25vw,2.25rem)}
   .agenda-conteudo:has(.agenda-evento-cartaz) > .card-cta{grid-row:auto}
 }
 

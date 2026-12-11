@@ -7,7 +7,7 @@
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="stylesheet" href="site.css">
 </head>
-<body class="inner-page">
+<body class="inner-page campaigns-page">
 <a class="skip" href="#principal">Pular para o conteúdo</a>
 <header class="site-header">
   <a class="overlay-brand" href="index.html" aria-label="Cabana do Pai Miguel das Almas, início">
@@ -24,22 +24,37 @@
     <button class="theme-toggle" type="button" aria-label="Modo escuro" aria-pressed="false" title="Ativar modo escuro"><span aria-hidden="true">☾</span></button>
   </nav>
 </header>
-<main class="wrap page-content" id="principal">
-  <h1>Campanhas</h1>
+<main id="principal">
+  <section class="campaigns-hero" aria-labelledby="campanhas-titulo">
+    <div class="wrap">
+      <h1 id="campanhas-titulo" class="banner-title">Campanhas</h1>
+    </div>
+  </section>
+  <div class="wrap page-content">
   <div class="campaign-list">
-    <section class="campaign" id="caravana-do-amor" aria-labelledby="caravana-titulo">
-      <h2 id="caravana-titulo">Caravana do Amor</h2>
-      <p>Em breve, informações sobre a Caravana e como participar.</p>
-    </section>
-    <section class="campaign" id="cestas-basicas" aria-labelledby="cestas-titulo">
-      <h2 id="cestas-titulo">Doação de Cestas Básicas</h2>
-      <p>Em breve, informações sobre a entrega de doações.</p>
-    </section>
-    <section class="campaign" id="obras-da-casa" aria-labelledby="obras-titulo">
-      <h2 id="obras-titulo">Campanha de Arrecadação para as Obras da Casa</h2>
-      <p>Em breve, informações sobre as obras e como contribuir.</p>
-    </section>
+    <a class="campaign campaign-link" id="caravana-do-amor" href="caravana-do-amor.html">
+      <h2><span class="card-icon card-icon-campaign" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20.5 8.7c0 4-8.5 9.3-8.5 9.3S3.5 12.7 3.5 8.7a4.5 4.5 0 0 1 8.5-2 4.5 4.5 0 0 1 8.5 2Z"/></svg></span><span>Caravana do Amor</span></h2>
+      <p>Uma iniciativa solidária da Cabana.</p>
+      <span class="card-cta">Conheça a campanha</span>
+    </a>
+    <a class="campaign campaign-link" id="cestas-basicas" href="cestas-basicas.html">
+      <h2><span class="card-icon card-icon-campaign" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 9h16l-2 10H6L4 9Zm3 0 3-5m7 5-3-5M9 12v4m3-4v4m3-4v4"/></svg></span><span>Doação de Cestas Básicas</span></h2>
+      <p>Arrecadação de alimentos e cestas básicas.</p>
+      <span class="card-cta">Conheça a campanha</span>
+    </a>
+    <a class="campaign campaign-link" id="obras-da-casa" href="obras-da-casa.html">
+      <h2><span class="card-icon card-icon-campaign" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m3 11 9-7 9 7M5 10v9h14v-9m-9 9v-5h4v5"/></svg></span><span>Campanha de Arrecadação para as Obras da Casa</span></h2>
+      <p>Contribuições para as obras e a manutenção do terreiro.</p>
+      <span class="card-cta">Conheça a campanha</span>
+    </a>
   </div>
+  </div>
+<section class="wrap location" aria-labelledby="localizacao-titulo">
+  <h2 id="localizacao-titulo">Localização</h2>
+  <p>Rua Samuel das Neves, 932 - Pechincha</p>
+  <iframe class="location-map" title="Mapa da Cabana do Pai Miguel das Almas" src="https://maps.google.com/maps?q=Rua%20Samuel%20das%20Neves%2C%20932%20-%20Pechincha&amp;output=embed" width="1120" height="360" loading="lazy"></iframe>
+  <a class="card-cta" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Samuel%20das%20Neves%2C%20932%20-%20Pechincha" target="_blank" rel="noopener noreferrer">Como chegar</a>
+</section>
 </main>
 <footer><div class="wrap">Cabana do Pai Miguel das Almas · Prévia do site</div></footer>
 <script src="theme.js"></script>

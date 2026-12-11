@@ -32,7 +32,7 @@ function selecionarEventos(somenteSemana, agora) {
   const [, domingo] = semanaDaCabana(agora);
   return ordenados
     .filter(({ data, exibirNoBanner }) => data >= hoje && data <= domingo && exibirNoBanner !== false)
-    .slice(0, 2);
+    .slice(0, 1);
 }
 
 function preencherAgenda() {
@@ -51,7 +51,22 @@ function preencherAgenda() {
     nome.textContent = titulo;
     horario.dateTime = hora ? data + "T" + hora : data;
     horario.textContent = dataNoBrasil.format(new Date(data + "T00:00:00Z")) + (hora ? " às " + hora : "");
-    item.append(nome, horario);
+    if (somenteSemana) {
+      const selo = document.createElement("span");
+      selo.className = "agenda-data";
+      selo.setAttribute("aria-hidden", "true");
+      const dia = document.createElement("span");
+      dia.textContent = data.slice(8, 10);
+      const mes = document.createElement("span");
+      mes.textContent = new Intl.DateTimeFormat("pt-BR", { month: "short", timeZone: "UTC" })
+        .format(new Date(data + "T00:00:00Z")).replace(".", "");
+      selo.append(dia, mes);
+      const detalhes = document.createElement("div");
+      detalhes.append(nome, horario);
+      item.append(selo, detalhes);
+    } else {
+      item.append(nome, horario);
+    }
     lista.append(item);
   }
   painel.replaceChildren(lista);

@@ -14,7 +14,8 @@
   <a class="overlay-brand" href="#principal" aria-label="Cabana do Pai Miguel das Almas, início">
     <img src="cpma.webp" width="1080" height="1090" alt="">
   </a>
-  <nav class="overlay-nav" aria-label="Navegação principal">
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" hidden>Menu</button>
+  <nav id="menu-principal" class="overlay-nav" aria-label="Navegação principal">
     <a href="campanhas.html">Campanhas</a>
     <a href="trabalhos.html">Trabalhos</a>
     <a href="agenda.html">Agenda</a>
@@ -37,20 +38,20 @@
   <h2 id="atendimento-titulo" class="banner-title">Destaques da Cabana</h2>
   <ol class="wrap atendimento-cards">
     <li>
-      <h3>NOSSAS REDES SOCIAIS</h3>
+      <h3><span class="card-icon card-icon-social" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><span>NOSSAS REDES SOCIAIS</span></h3>
       <p>Acompanhe nossas postagens em nossas redes sociais</p>
       <div class="social-links">
-        <a class="card-cta" href="https://www.instagram.com/cabanapaimigueldasalmas/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Cabana (abre em nova aba)">Instagram</a>
-        <a class="card-cta" href="https://www.youtube.com/@cabanadopaimigueldasalmas" target="_blank" rel="noopener noreferrer" aria-label="YouTube da Cabana (abre em nova aba)">YouTube</a>
+        <a class="card-cta social-instagram" href="https://www.instagram.com/cabanapaimigueldasalmas/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Cabana (abre em nova aba)"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a class="card-cta social-youtube" href="https://www.youtube.com/@cabanadopaimigueldasalmas" target="_blank" rel="noopener noreferrer" aria-label="YouTube da Cabana (abre em nova aba)"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg></a>
       </div>
     </li>
     <li>
-      <h3>AGENDA</h3>
+      <h3><span class="card-icon card-icon-calendar" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 4v4m8-4v4M4 11h16m-12 4h3"/></svg></span><span>AGENDA</span></h3>
       <p>Acompanhe nossa agenda mensal</p>
       <a class="card-cta" href="agenda.html" aria-label="Saiba mais sobre a agenda">Saiba mais</a>
     </li>
     <li>
-      <h3>CAMPANHAS</h3>
+      <h3><span class="card-icon card-icon-campaign" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 10v5h5l9 4V6l-9 4zM8 15l2 5m10-11 2-2m-2 9 2 2"/></svg></span><span>CAMPANHAS</span></h3>
       <p>Saiba como contribuir com as campanhas da casa</p>
       <a class="card-cta" href="campanhas.html" aria-label="Saiba mais sobre as campanhas">Saiba mais</a>
     </li>
@@ -58,10 +59,15 @@
 </section>
 <section class="section" aria-labelledby="eventos-semana">
   <div class="wrap agenda-banner">
-    <h2 id="eventos-semana">Próximos eventos da semana</h2>
-    <div data-agenda="semana"><p>Nenhum próximo evento para exibir nesta semana.</p></div>
-    <p class="agenda-aviso"><strong>Observação:</strong> Pode haver alterações no cronograma.</p>
-    <a class="card-cta" href="agenda.html">Ver agenda completa</a>
+    <div class="agenda-faixa">
+      <img src="cpma.webp" width="52" height="52" alt="">
+      <h2 id="eventos-semana">Próximo evento da semana</h2>
+    </div>
+    <div class="agenda-conteudo">
+      <div data-agenda="semana"><p>Nenhum próximo evento para exibir nesta semana.</p></div>
+      <p class="agenda-aviso"><strong>Observação:</strong> Pode haver alterações no cronograma.</p>
+      <a class="card-cta" href="agenda.html">Ver agenda completa</a>
+    </div>
   </div>
 </section>
 <section class="section" id="blog"><div class="wrap"><h2>Blog</h2><p>Em breve, as primeiras publicações.</p></div></section>
@@ -88,5 +94,6 @@
 <script src="theme.js"></script>
 <script src="agenda-dados.js"></script>
 <script src="agenda.js"></script>
+<script src="menu.js"></script>
 </body>
 </html>

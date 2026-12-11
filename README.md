@@ -31,4 +31,4 @@ Extraia o ZIP na raiz do repositório e faça o commit dos arquivos. Para hosped
 
 ## Agenda de eventos
 
-Edite `agenda-dados.js` para cadastrar eventos. Cada evento tem um título, uma data no formato AAAA-MM-DD e, opcionalmente, um horário no formato HH:MM. A página Agenda lista os eventos cadastrados e a página inicial mostra até dois próximos eventos da semana corrente, incluindo os do dia, no fuso de São Paulo. Use `exibirNoBanner: false` nos eventos que devem aparecer somente na Agenda.
+Edite `agenda-dados.js` para cadastrar eventos. Cada evento tem um título, uma data no formato AAAA-MM-DD e, opcionalmente, um horário no formato HH:MM. A página Agenda lista os eventos cadastrados e a página inicial mostra somente o próximo evento da semana corrente, incluindo os do dia, no fuso de São Paulo. Use `exibirNoBanner: false` nos eventos que devem aparecer somente na Agenda.
